@@ -3,6 +3,8 @@
 Regression model that predicts a movie's IMDb rating from genre, director, three lead actors, year and duration, served through Streamlit.
 Dataset: https://www.kaggle.com/datasets/adrianmcmahon/imdb-india-movies
 
+**Live App:** [https://codsofttasks-uqnfftg8ksdx6eiazwuvmg.streamlit.app/](https://codsofttasks-uqnfftg8ksdx6eiazwuvmg.streamlit.app/)
+
 ## Run it
 ```bash
 pip install -r requirements.txt
