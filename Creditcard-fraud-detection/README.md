@@ -3,6 +3,8 @@
 Detects fraudulent card transactions (Logistic Regression / Random Forest, with class-weighting, SMOTE and
 undersampling compared) and serves the result in a Streamlit app.
 
+## Live Demo:[Credit Card Fraud Detection App](https://codsofttasks-5yhuweaoiyehpddhgawmoh.streamlit.app/)
+
 ## Run locally
 ```bash
 python -m venv .venv && .venv\Scripts\activate      # Windows  (macOS/Linux: source .venv/bin/activate)
