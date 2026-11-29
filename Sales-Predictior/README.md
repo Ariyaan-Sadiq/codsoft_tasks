@@ -1,5 +1,7 @@
 # Sales Prediction (Streamlit)
 
+🚀 **Live Demo:** [View the App on Streamlit](https://codsofttasks-4rxdeuouqewwbpv4twqrss.streamlit.app/)
+
 ## Run locally
 ```
 pip install -r requirements.txt
